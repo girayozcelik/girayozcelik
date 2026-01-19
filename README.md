@@ -10,7 +10,7 @@
 
 I'm a **Freelance Software Engineer** based in **Ankara**, focused on building scalable frontend architectures and AI-integrated web solutions. Currently exploring **Predictive Maintenance** systems and **Real-time Data Visualization**.
 
-- 🔭 I’m currently working on **Biosys Ventilator Monitoring System**
+- 🔭 I’m currently working on **Advanced AI System**
 - 🌱 I’m currently learning **Advanced System Design & AI Integration**
 - ⚡ Tech Stack: **React, Python, TypeScript**
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/giray-özçelik-a32283238)
