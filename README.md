@@ -1,3 +1,11 @@
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F80ED&width=435&lines=Freelance+Software+Engineer;React+%2B+FastAPI+Developer;Predictive+Maintenance+Enthusiast;Building+Next-Gen+Medical+Tech" alt="Typing SVG" />
+  </a>
+</div>
+
+---
+
 ### Hi there, I'm Giray! 👋
 
 I'm a **Freelance Software Engineer** based in **Ankara**, focused on building scalable frontend architectures and AI-integrated web solutions. Currently exploring **Predictive Maintenance** systems and **Real-time Data Visualization**.
@@ -9,21 +17,16 @@ I'm a **Freelance Software Engineer** based in **Ankara**, focused on building s
 
 ---
 
-### 🛠️ Languages and Tools
-<p align="left"> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
-  <a href="https://redux-toolkit.js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" alt="fastapi" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-</p>
+### 🛠️ Tech Stack & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,redux,tailwind,python,fastapi,git,vscode,github,postman&perline=5" />
+</div>
 
 ---
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=girayozcelik&show_icons=true&theme=radical&hide_border=true" alt="girayozcelik" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=girayozcelik&layout=compact&theme=radical&hide_border=true" alt="girayozcelik" />
-</p>
+### 📈 Most Used Languages
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=girayozcelik&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="girayozcelik" />
+</div>
